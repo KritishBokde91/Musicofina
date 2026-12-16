@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/images/albums/album_misty_peaks.jpg",
+    "id": 1015,
+    "author": "Alexey Topolyanskiy",
+    "url": "https://unsplash.com/photos/-oWyJoSqBRM",
+    "download_url": "https://picsum.photos/id/1015/800/800",
+    "size": 114005
+  },
+  {
+    "path": "assets/images/albums/album_horizon.jpg",
+    "id": 1018,
+    "author": "Andrew Ridley",
+    "url": "https://unsplash.com/photos/Kt5hRENuotI",
+    "download_url": "https://picsum.photos/id/1018/800/800",
+    "size": 85118
+  },
+  {
+    "path": "assets/images/albums/album_winter_echoes.jpg",
+    "id": 1036,
+    "author": "Wolfgang Lutz",
+    "url": "https://unsplash.com/photos/yOujaSETXlo",
+    "download_url": "https://picsum.photos/id/1036/800/800",
+    "size": 83291
+  },
+  {
+    "path": "assets/images/albums/album_forest_haze.jpg",
+    "id": 1043,
+    "author": "Christian Joudrey",
+    "url": "https://unsplash.com/photos/mWRR1xj95hg",
+    "download_url": "https://picsum.photos/id/1043/800/800",
+    "size": 154330
+  },
+  {
+    "path": "assets/images/albums/album_coastal_drift.jpg",
+    "id": 1050,
+    "author": "Joseph Barrientos",
+    "url": "https://unsplash.com/photos/xcC5ozHk_N8",
+    "download_url": "https://picsum.photos/id/1050/800/800",
+    "size": 98007
+  },
+  {
+    "path": "assets/images/albums/album_city_lights.jpg",
+    "id": 1067,
+    "author": "Kevin Young",
+    "url": "https://unsplash.com/photos/-icmOdYWXuQ",
+    "download_url": "https://picsum.photos/id/1067/800/800",
+    "size": 84364
+  },
+  {
+    "path": "assets/images/albums/album_midnight_neon.jpg",
+    "id": 1076,
+    "author": "Samuel Zeller",
+    "url": "https://unsplash.com/photos/WlD3vixTVUg",
+    "download_url": "https://picsum.photos/id/1076/800/800",
+    "size": 147811
+  },
+  {
+    "path": "assets/images/albums/album_velvet_sunset.jpg",
+    "id": 1080,
+    "author": "veeterzy",
+    "url": "https://unsplash.com/photos/OJJIaFZOeX4",
+    "download_url": "https://picsum.photos/id/1080/800/800",
+    "size": 126854
+  },
+  {
+    "path": "assets/images/artists/artist_dhalius.jpg",
+    "id": 1005,
+    "author": "Matthew Wiebe",
+    "url": "https://unsplash.com/photos/tBtuxtLvAZs",
+    "download_url": "https://picsum.photos/id/1005/800/800",
+    "size": 48386
+  },
+  {
+    "path": "assets/images/artists/artist_aydio.jpg",
+    "id": 1011,
+    "author": "Roberto Nickson",
+    "url": "https://unsplash.com/photos/7BjmDICVloE",
+    "download_url": "https://picsum.photos/id/1011/800/800",
+    "size": 52905
+  },
+  {
+    "path": "assets/images/artists/artist_luna.jpg",
+    "id": 1027,
+    "author": "Roksolana Zasiadko",
+    "url": "https://unsplash.com/photos/LyeduBb2Auk",
+    "download_url": "https://picsum.photos/id/1027/800/800",
+    "size": 45428
+  },
+  {
+    "path": "assets/images/artists/artist_kael.jpg",
+    "id": 1062,
+    "author": "Matthew Wiebe",
+    "url": "https://unsplash.com/photos/2Ts5HnA67k8",
+    "download_url": "https://picsum.photos/id/1062/800/800",
+    "size": 45507
+  },
+  {
+    "path": "assets/images/artists/artist_solstice.jpg",
+    "id": 1074,
+    "author": "Samuel Scrimshaw",
+    "url": "https://unsplash.com/photos/sseiVD2XsOk",
+    "download_url": "https://picsum.photos/id/1074/800/800",
+    "size": 79214
+  },
+  {
+    "path": "assets/images/backgrounds/bg_misty_ridge.jpg",
+    "id": 1002,
+    "author": "NASA",
+    "url": "https://unsplash.com/photos/6-jTZysYY_U",
+    "download_url": "https://picsum.photos/id/1002/1080/1600",
+    "size": 212019
+  },
+  {
+    "path": "assets/images/backgrounds/bg_aurora_night.jpg",
+    "id": 1022,
+    "author": "Vashishtha Jogi",
+    "url": "https://unsplash.com/photos/bClr95glx6k",
+    "download_url": "https://picsum.photos/id/1022/1080/1600",
+    "size": 162140
+  },
+  {
+    "path": "assets/images/backgrounds/bg_cascade_mist.jpg",
+    "id": 1039,
+    "author": "Andrew Coelho",
+    "url": "https://unsplash.com/photos/VB-w_3dnyvI",
+    "download_url": "https://picsum.photos/id/1039/1080/1600",
+    "size": 349234
+  }
+]
